@@ -1,0 +1,1 @@
+# Responsive-urun-listeleme-sayfasi
