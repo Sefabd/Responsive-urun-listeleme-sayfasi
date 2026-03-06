@@ -4,10 +4,10 @@
 Bu proje, sadece **HTML** ve **CSS** kullanılarak geliştirilmiş, mobil uyumlu (responsive) bir ürün listeleme sayfasıdır.
 
 ##  Özellikler
-* CSS Grid & Flexbox:** Ürün kartları Grid, menü ve filtreler Flexbox ile hizalandı.
-* 3 Farklı Kırılım:** Ekran boyutuna göre ürünler 4, 2 veya 1 sütun olarak değişir.
-* Modern CSS:** Renkler ve sabitler için CSS Değişkenleri (`:root`) kullanıldı.
-* Etkileşim:** Butonlar ve kartlar için hover/active efektleri eklendi.
+* CSS Grid & Flexbox: Ürün kartları Grid, menü ve filtreler Flexbox ile hizalandı.
+* 3 Farklı Kırılım: Ekran boyutuna göre ürünler 4, 2 veya 1 sütun olarak değişir.
+* Modern CSS: Renkler ve sabitler için CSS Değişkenleri (`:root`) kullanıldı.
+* Etkileşim: Butonlar ve kartlar için hover/active efektleri eklendi.
 
 ##  Dosya Yapısı
 * `index.html`: Sayfa içeriği ve semantik yapı.
